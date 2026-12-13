@@ -24,7 +24,7 @@ set selection-clipboard clipboard
 set vertical-center true
 set zoom-center true
 
-set font "JetBrains Mono 10"
+set font "JetBrainsMono Nerd Font normal 10"
 set default-bg "#1A1B26"
 set default-fg "#C0CAF5"
 
@@ -45,5 +45,6 @@ set notification-fg "#15161E"
 
 set notification-error-fg "#15161E"
 
-set recolor-lightcolor "#1C1C1C"
+set recolor-darkcolor "#C0CAF5"
+set recolor-lightcolor "#1A1B26"
 set recolor-keephue true
